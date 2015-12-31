@@ -54,5 +54,11 @@ TBD
 `sudo vim imagick.ini`
 写入内容
 `extension=imagick.so`
+打开目录`/etc/php5/fpm/conf.d/`, 创建软连接
+`ln -s ../../mods-available/imagick.ini imagick.ini`
 5. 重启`nginx`服务
 `sudo service nginx start`
+
+
+## 上传项目到`nginx`的`html`目录
+`# cp [project] /usr/share/nginx/html`
