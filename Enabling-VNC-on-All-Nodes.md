@@ -21,4 +21,5 @@ vncserver_listen=0.0.0.0
 vncserver_proxyclient_address=<COMPUTE_NODE1_IP>
 ```
 Restart the nova service for the changes to take effect.
+
 `sudo service openstack-nova-compute restart`
